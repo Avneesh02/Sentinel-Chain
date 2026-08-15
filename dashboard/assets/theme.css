@@ -1,0 +1,17 @@
+body { margin: 0; background: #f6f8fb; color: #1f2937; font-family: Arial, sans-serif; }
+.app-shell { max-width: 1500px; margin: auto; padding: 20px 28px 40px; }
+.header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #dce3eb; margin-bottom: 18px; }
+.header h1 { color: #12355b; margin: 0; }
+.header p, .header-note { color: #607080; }
+.filters { display: grid; grid-template-columns: repeat(6, minmax(150px, 1fr)); gap: 12px; margin-bottom: 20px; }
+.kpi-grid { display: grid; grid-template-columns: repeat(6, minmax(150px, 1fr)); gap: 14px; margin: 20px 0; }
+.metric-card, .brief { background: #ffffff; border: 1px solid #e4e9ef; border-radius: 12px; box-shadow: 0 3px 10px rgba(18, 53, 91, .06); padding: 16px; }
+.metric-label { color: #607080; font-size: 13px; }
+.metric-value { color: #12355b; font-size: 26px; font-weight: 700; margin-top: 6px; }
+.metric-value.warning { color: #e28714; }.metric-value.critical { color: #e15759; }
+.chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding: 18px 0; }
+.tabs { background: #fff; border-radius: 12px; padding: 8px 18px; }.forecast-filter { max-width: 240px; margin: 18px 0; }.brief-panel { display: grid; gap: 10px; padding-bottom: 20px; }
+.threshold-control { background: #fff; border: 1px solid #e4e9ef; border-radius: 8px; padding: 8px 12px; color: #12355b; font-size: 13px; }.threshold-control label { display: block; margin-bottom: 2px; }
+.insight-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 6px; }.insight { background: #eaf5f4; border-left: 4px solid #1ba39c; border-radius: 6px; padding: 12px; color: #23415d; }.download-button { background: #12355b; border: none; border-radius: 6px; color: white; cursor: pointer; margin: 8px 0; padding: 10px 16px; }
+.generate-brief-button { background: #1ba39c; border: none; border-radius: 6px; color: white; cursor: pointer; margin: 16px 0 6px; padding: 10px 16px; }.live-brief-status { color: #23415d; font-size: 14px; margin-bottom: 12px; }
+@media (max-width: 900px) { .filters, .kpi-grid, .chart-grid, .insight-notes { grid-template-columns: 1fr; } .header { align-items: flex-start; flex-direction: column; } }

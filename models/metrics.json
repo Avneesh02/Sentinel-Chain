@@ -1,0 +1,217 @@
+{
+  "forecasting": {
+    "demand": {
+      "comparison": [
+        {
+          "model": "Ridge Regression",
+          "mae": 1.5099319331129675,
+          "rmse": 1.8394618421063373,
+          "mape": 81.20315020241472,
+          "smape": 49.368205239103155,
+          "training_time": 0.003973642985026042
+        },
+        {
+          "model": "LightGBM",
+          "mae": 1.5488983515974224,
+          "rmse": 1.9212052773120734,
+          "mape": 82.06871364232073,
+          "smape": 49.192396753396544,
+          "training_time": 0.3775512907240126
+        },
+        {
+          "model": "Seasonal Naive",
+          "mae": 2.125,
+          "rmse": 2.654306932875023,
+          "mape": 101.588303671637,
+          "smape": 58.72497872497872,
+          "training_time": 0.012425316704644097
+        }
+      ],
+      "selected_model": "Ridge Regression",
+      "baseline_improvement_pct": 28.944379618213294
+    },
+    "revenue": {
+      "comparison": [
+        {
+          "model": "Ridge Regression",
+          "mae": 96.84625843614029,
+          "rmse": 116.5661497912181,
+          "mape": 81.10301567178851,
+          "smape": 49.309704680158944,
+          "training_time": 0.0035121175977918836
+        },
+        {
+          "model": "LightGBM",
+          "mae": 100.61116258048288,
+          "rmse": 122.55091760528525,
+          "mape": 84.80357938868124,
+          "smape": 49.99391979918155,
+          "training_time": 0.028036408954196505
+        },
+        {
+          "model": "Seasonal Naive",
+          "mae": 126.794724885,
+          "rmse": 161.6377486372703,
+          "mape": 101.58830361323774,
+          "smape": 58.72497881338805,
+          "training_time": 0.0017589728037516277
+        }
+      ],
+      "selected_model": "Ridge Regression",
+      "baseline_improvement_pct": 23.619647012935516,
+      "r2": 0.2608134398595261
+    }
+  },
+  "classification": {
+    "comparison": [
+      {
+        "model": "LightGBM",
+        "roc_auc": 0.7577766029452576,
+        "pr_auc": 0.8280301016574212,
+        "precision": 0.8288718929254302,
+        "recall": 0.5717111770524234,
+        "f1": 0.6766829268292683,
+        "training_time": 0.19370460510253906,
+        "confusion_matrix": [
+          [
+            2005,
+            358
+          ],
+          [
+            1299,
+            1734
+          ]
+        ]
+      },
+      {
+        "model": "XGBoost",
+        "roc_auc": 0.7528097263854129,
+        "pr_auc": 0.8254250735735301,
+        "precision": 0.8136759981642956,
+        "recall": 0.5845697329376854,
+        "f1": 0.680353031465848,
+        "training_time": 0.46567797660827637,
+        "confusion_matrix": [
+          [
+            1957,
+            406
+          ],
+          [
+            1260,
+            1773
+          ]
+        ]
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.7468904959816403,
+        "pr_auc": 0.8195669313499153,
+        "precision": 0.8088642659279779,
+        "recall": 0.5776458951533135,
+        "f1": 0.6739757645701097,
+        "training_time": 1.038346529006958,
+        "confusion_matrix": [
+          [
+            1949,
+            414
+          ],
+          [
+            1281,
+            1752
+          ]
+        ]
+      },
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.6928200850037374,
+        "pr_auc": 0.7893254279871571,
+        "precision": 0.8300760043431054,
+        "recall": 0.504121332014507,
+        "f1": 0.6272820512820513,
+        "training_time": 1.0235874652862549,
+        "confusion_matrix": [
+          [
+            2050,
+            313
+          ],
+          [
+            1504,
+            1529
+          ]
+        ]
+      },
+      {
+        "model": "Dummy Classifier",
+        "roc_auc": 0.5075900180536318,
+        "pr_auc": 0.5658651600027667,
+        "precision": 0.5689479060265578,
+        "recall": 0.5509396636993076,
+        "f1": 0.5597989949748744,
+        "training_time": 0.0011491775512695312,
+        "confusion_matrix": [
+          [
+            1097,
+            1266
+          ],
+          [
+            1362,
+            1671
+          ]
+        ]
+      }
+    ],
+    "selected_model": "LightGBM",
+    "final_metrics": {
+      "model": "LightGBM",
+      "roc_auc": 0.7571986746438073,
+      "pr_auc": 0.8283685817456596,
+      "precision": 0.826647564469914,
+      "recall": 0.5707220573689417,
+      "f1": 0.6752486834406085,
+      "training_time": 0.2978978157043457,
+      "confusion_matrix": [
+        [
+          2000,
+          363
+        ],
+        [
+          1302,
+          1731
+        ]
+      ]
+    }
+  },
+  "risk_engine": {
+    "bucket_statistics": [
+      {
+        "risk_level": "Medium",
+        "order_count": 1396,
+        "avg_predicted_risk": 0.4709,
+        "actual_late_delivery_rate": 0.1848,
+        "avg_order_value": 236.47,
+        "revenue_exposure": 330110.68
+      },
+      {
+        "risk_level": "High",
+        "order_count": 10238,
+        "avg_predicted_risk": 0.5652,
+        "actual_late_delivery_rate": 0.4339,
+        "avg_order_value": 254.36,
+        "revenue_exposure": 2604123.48
+      },
+      {
+        "risk_level": "Critical",
+        "order_count": 4758,
+        "avg_predicted_risk": 0.8343,
+        "actual_late_delivery_rate": 0.9008,
+        "avg_order_value": 260.09,
+        "revenue_exposure": 1237506.29
+      }
+    ],
+    "high_risk_capture_rate": 0.5344,
+    "false_alert_rate": 0.1346,
+    "revenue_exposure_captured": 1426900.82,
+    "high_risk_orders": 5549,
+    "critical_orders": 4758
+  }
+}
